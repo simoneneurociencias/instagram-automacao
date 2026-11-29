@@ -125,10 +125,17 @@
         "direct: Instagram API erro: An unknown error has occurred.",
         "resposta pública não postada: o direct falhou antes"
       ]
+    },
+    "18139020367751970": {
+      "regra": "reset-teste",
+      "em": "2026-11-29T18:34:58.599Z",
+      "erros": []
     }
   },
   "conversas": {},
-  "execucoes": 443,
-  "ultimaExecucao": "2026-11-29T09:58:08.910Z",
-  "historico": []
+  "execucoes": 444,
+  "ultimaExecucao": "2026-11-29T18:35:15.414Z",
+  "historico": [
+    "2026-11-29T18:35:15.414Z"
+  ]
 }
