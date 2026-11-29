@@ -46,7 +46,7 @@
       "origens": [
         "comentario"
       ],
-      "_porque": "Simone 23/11/2026: teste de 6 perguntas no direct (PDF RESET-ManyChat), montado no robô. Resultado por pilar, áudio, convite ao webinário e WhatsApp antes do link. Textos com ajuste do copy-chief (gênero e 'por que ela aparece').",
+      "_porque": "Simone 23/11/2026: teste de 6 perguntas no direct (PDF RESET-ManyChat), montado no robô. Resultado por pilar, áudio, convite ao webinário e WhatsApp antes do link. Textos com ajuste do copy-chief (gênero e 'por que ela aparece'). 29/11: sem midias (responde RESET em qualquer post, decisão dela) + botão do diagnóstico isca depois do pilar.",
       "respostaPublica": [
         "Te mandei no direct."
       ],
@@ -108,6 +108,11 @@
           }
         },
         "gravei": "Gravei um áudio pra você:",
+        "diagnostico": {
+          "texto": "Pra você ver isso com mais detalhe, preparei um diagnóstico completo:",
+          "botao": "Acessar diagnóstico",
+          "url": "https://lp.selfcreation.com.br/diagnostico/?isca=1"
+        },
         "convite": {
           "texto": "E se você quer entender de onde vem essa trava e por que ela aparece, é exatamente sobre isso que eu falo ao vivo no webinário Os 3 Segredos do Terapeuta de Alto Valor. Sábado, 16 de janeiro, das 13h às 17h.",
           "sim": "Quero o link da vaga",
