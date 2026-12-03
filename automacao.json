@@ -108,13 +108,8 @@
           }
         },
         "gravei": "Gravei um áudio pra você:",
-        "diagnostico": {
-          "texto": "Pra você ver isso com mais detalhe, preparei um diagnóstico completo:",
-          "botao": "Acessar diagnóstico",
-          "url": "https://lp.selfcreation.com.br/diagnostico/?isca=1"
-        },
         "convite": {
-          "texto": "E se você quer entender de onde vem essa trava e por que ela aparece, é exatamente sobre isso que eu falo ao vivo no webinário Os 3 Segredos do Terapeuta de Alto Valor. Sábado, 16 de janeiro, das 13h às 17h.",
+          "texto": "E se você quer entender de onde vem essa trava e por que ela aparece, é exatamente sobre isso que eu falo ao vivo no webinário Os 3 Segredos do Terapeuta de Alto Valor. Sábado, 6 de março, das 13h às 17h.",
           "sim": "Quero o link da vaga",
           "nao": "Agora não"
         },
@@ -122,7 +117,7 @@
         "depoisZapLink": "Anotado! Aqui está o link da sua vaga:",
         "botaoVaga": "Garantir minha vaga",
         "urlVaga": "https://lp.selfcreation.com.br/3-segredos/?origem=reset-direct&pilar={pilar}",
-        "pedeZapLembrar": "Sem problema. Me manda o seu WhatsApp que eu te lembro perto do dia.",
+        "pedeZapLembrar": "Sem problema. Quando for a hora pra você, é só me chamar por aqui. E se quiser deixar o seu contato para uma próxima oportunidade, me manda o seu WhatsApp.",
         "depoisZapLembrar": "Anotado. Te aviso por lá.",
         "zapInvalido": "Acho que esse não é um número de WhatsApp. Me manda de novo com DDD, assim: (21) 99999-9999.",
         "planilha": "https://script.google.com/macros/s/AKfycbzOzLiS64c2E3Q0mwasd8GPw8rWm5bAvaAKuhiaiiQ-DF5IV7ZUROZSLB-RCkScIkPu/exec"
