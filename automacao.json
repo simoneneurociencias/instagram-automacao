@@ -277,7 +277,7 @@
         "comentario"
       ],
       "porLegenda": true,
-      "_porque": "Simone 05/11/2026: quem não segue recebe antes \"Já me segue?\"; quem segue (ou depois do Já te sigo) recebe o cartão Começar agora → /bio/. 03/12/2026: sem midias, CONSULTA responde em qualquer post (decisão dela, igual ao RESET).",
+      "_porque": "Simone 05/11/2026: quem não segue recebe antes \"Já me segue?\"; quem segue (ou depois do Já te sigo) recebe o cartão Começar agora → /bio/. 03/12/2026: ela confirmou: CONSULTA só nos posts marcados e nos posts novos cuja legenda chama \"Comenta CONSULTA\" (porLegenda), não em qualquer post.",
       "convite": {
         "titulo": "Sua consulta te espera 💛",
         "subtitulo": "Presente para quem me acompanha. Já me segue?",
@@ -285,7 +285,12 @@
         "botao": "Já te sigo ✓",
         "perfil": "https://www.instagram.com/sicarneironeurociencia/"
       },
-      "aindaNaoSegue": "Toca em Seguir e depois em Já te sigo 💛"
+      "aindaNaoSegue": "Toca em Seguir e depois em Já te sigo 💛",
+      "midias": [
+        "18502395418103503",
+        "18358609327219648",
+        "18116667062129441"
+      ]
     },
     {
       "nome": "consulta",
