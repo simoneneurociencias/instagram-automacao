@@ -130,10 +130,23 @@
       "regra": "reset-teste",
       "em": "2026-11-29T18:34:58.599Z",
       "erros": []
+    },
+    "18124289029984491": {
+      "regra": "reset-teste",
+      "em": "2026-12-04T07:14:41.731Z",
+      "erros": []
+    },
+    "18351210121252709": {
+      "regra": "reset-teste",
+      "em": "2026-12-04T07:15:01.901Z",
+      "erros": []
     }
   },
   "conversas": {},
-  "execucoes": 450,
-  "ultimaExecucao": "2026-12-03T10:41:50.302Z",
-  "historico": []
+  "execucoes": 451,
+  "ultimaExecucao": "2026-12-04T07:15:13.896Z",
+  "historico": [
+    "2026-12-04T07:15:13.896Z",
+    "2026-12-04T07:15:13.896Z"
+  ]
 }
