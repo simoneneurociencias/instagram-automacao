@@ -140,10 +140,17 @@
       "regra": "reset-teste",
       "em": "2026-12-04T07:15:01.901Z",
       "erros": []
+    },
+    "17916170115481786": {
+      "regra": "reset-teste",
+      "em": "2026-12-07T22:45:23.571Z",
+      "erros": []
     }
   },
   "conversas": {},
-  "execucoes": 459,
-  "ultimaExecucao": "2026-12-07T09:04:34.388Z",
-  "historico": []
+  "execucoes": 460,
+  "ultimaExecucao": "2026-12-07T22:45:48.420Z",
+  "historico": [
+    "2026-12-07T22:45:48.420Z"
+  ]
 }
