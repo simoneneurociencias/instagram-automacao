@@ -183,6 +183,10 @@ export async function rodarCiclo(ig, config, estado, { dryRun = false, log = con
 
       const regra = acharRegra(config.regras, c.text, { mediaId: post.id, origem: 'comentario', legenda: post.caption || '' });
       if (!regra) continue;
+      // Teste no direct (RESET): só o Worker sabe fazer. Aqui a regra não tem `direct` nem
+      // cartão, e este ciclo postava "Te mandei no direct." de novo, horas depois, sem mandar
+      // nada (auditoria 07/12/2026: 3 comentários com resposta dupla).
+      if (regra.quiz) continue;
 
       // Gate de seguidor: algumas iscas só são liberadas para quem já segue.
       // A consulta só responde para quem interagiu, que é o caso de quem comentou.
