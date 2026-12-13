@@ -137,7 +137,25 @@
         "depoisZapLembrar": "Anotado. Te aviso por lá.",
         "zapInvalido": "Acho que esse não é um número de WhatsApp. Me manda de novo com DDD, assim: (21) 99999-9999.",
         "planilha": "https://script.google.com/macros/s/AKfycbzOzLiS64c2E3Q0mwasd8GPw8rWm5bAvaAKuhiaiiQ-DF5IV7ZUROZSLB-RCkScIkPu/exec",
-        "depoisLinkDireto": "Aqui está o link da sua vaga:"
+        "depoisLinkDireto": "Aqui está o link da sua vaga:",
+        "diaSeguinte": {
+          "ativo": true,
+          "ate": "2026-12-31",
+          "origem": "reset-dia-seguinte",
+          "textos": [
+            "Oi, [nome]! Como é que você tá? 😊",
+            "Como você fez o teste até o fim, reservei pra você um valor especial no webinário Os 3 Segredos do Terapeuta de Alto Valor.",
+            "Pra quem se inscrever até o fim de dezembro, o ingresso sai pelo valor simbólico de R$ 47. É a minha retribuição pra quem assume esse compromisso agora. Em janeiro o valor não vai ser esse."
+          ],
+          "textoBotoes": "São 4 horas ao vivo, online, no dia 6 de março. E antes disso você entra num grupo especial, com terapeutas que têm o mesmo bloqueio que o seu e os outros, com muito conteúdo pra você aproveitar o encontro ao máximo.",
+          "botaoSim": "Garantir minha vaga",
+          "botaoNao": "Não é o meu momento"
+        },
+        "grupo": {
+          "texto": "Tudo bem, cada pessoa tem o seu momento 🤍 Pra gente continuar perto, eu tenho um grupo de expansão para terapeutas, com conteúdos, dinâmicas e o que vem por aí. Vem pra lá?",
+          "botao": "Entrar no grupo",
+          "url": ""
+        }
       }
     },
     {
