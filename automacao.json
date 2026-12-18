@@ -157,9 +157,10 @@
         "grupo": {
           "texto": "Tudo bem, cada pessoa tem o seu momento 🤍 Pra gente continuar perto, criei um grupo no WhatsApp para terapeutas. Lá você convive com outros terapeutas e eu compartilho novidades, exercícios e reflexões, áudios de reprogramação, visualização ativa e outras técnicas inovadoras, ferramentas criadas com inteligência artificial pra divulgar o seu trabalho e otimizar a sua rotina (como respostas automáticas no WhatsApp) e tutoriais de como conduzir as consultas. Quer entrar?",
           "botao": "Entrar no grupo",
-          "url": ""
+          "url": "https://chat.whatsapp.com/FbGSEseKpavJM6YqtylEHI"
         }
-      }
+      },
+      "nota": " 18/12: grupo.url = Lista de Espera RE:SET (Agora não / Não é o meu momento → caixa do grupo)."
     },
     {
       "nome": "reset-ainda-nao",
