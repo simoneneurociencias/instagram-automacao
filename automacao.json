@@ -112,10 +112,10 @@
           },
           "visibilidade": {
             "nome": "Visibilidade",
-            "texto": "O seu bloqueio está na Visibilidade. É ele que faz você gravar e apagar, e deixa você e o seu trabalho invisíveis para as pessoas.",
+            "texto": "O seu bloqueio está na Visibilidade. É ele que faz você gravar vídeos e recuar na hora de publicar, e seu trabalho fica invisível para as pessoas.",
             "audio": "",
             "em": "na Visibilidade",
-            "frase": "O bloqueio na Visibilidade faz você gravar e apagar, e deixa você e o seu trabalho invisíveis para as pessoas."
+            "frase": "O bloqueio da Visibilidade faz você gravar vídeos e recuar na hora de publicar, e seu trabalho fica invisível para as pessoas."
           },
           "autovalor": {
             "nome": "Autovalor",
