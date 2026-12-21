@@ -119,10 +119,10 @@
           },
           "autovalor": {
             "nome": "Autovalor",
-            "texto": "O seu bloqueio está no Autovalor. É ele que faz você sentir que ainda não sabe o suficiente, mesmo sabendo.",
+            "texto": "O seu bloqueio está no Autovalor. É ele que faz você sentir que ainda não sabe o suficiente, mesmo sabendo que é capaz.",
             "audio": "",
             "em": "no Autovalor",
-            "frase": "O bloqueio do Autovalor faz você sentir que ainda não sabe o suficiente, mesmo sabendo."
+            "frase": "O bloqueio do Autovalor faz você sentir que ainda não sabe o suficiente, mesmo sabendo que é capaz."
           },
           "nenhum": {
             "nome": "Nenhum",
