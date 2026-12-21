@@ -59,7 +59,7 @@
         "comentario",
         "direct"
       ],
-      "_porque": "Simone 23/11/2026: teste de 6 perguntas no direct (PDF RESET-ManyChat), montado no robô. Resultado por pilar, áudio, convite ao webinário e WhatsApp antes do link. Textos com ajuste do copy-chief (gênero e 'por que ela aparece'). 29/11: sem midias (responde RESET em qualquer post, decisão dela) + botão do diagnóstico isca depois do pilar. 07/12 (auditoria): RESET também no direct/resposta a story (começa pelo filtro; serve para refazer) + variações de digitação (resete, ressete, rezet, risete…). 07/12: 4 variações da resposta pública (copy-chief, escolha dela: 2, 3, 5 e 6) para não repetir a mesma frase. 07/12: texto da Visibilidade nas palavras dela ('deixa você e o seu trabalho invisíveis para as pessoas').",
+      "_porque": "Simone 23/11/2026: teste de 6 perguntas no direct (PDF RESET-ManyChat), montado no robô. Resultado por pilar, áudio, convite ao webinário e WhatsApp antes do link. Textos com ajuste do copy-chief (gênero e 'por que ela aparece'). 29/11: sem midias (responde RESET em qualquer post, decisão dela) + botão do diagnóstico isca depois do pilar. 07/12 (auditoria): RESET também no direct/resposta a story (começa pelo filtro; serve para refazer) + variações de digitação (resete, ressete, rezet, risete…). 07/12: 4 variações da resposta pública (copy-chief, escolha dela: 2, 3, 5 e 6) para não repetir a mesma frase. 07/12: texto da Visibilidade nas palavras dela ('deixa você e o seu trabalho invisíveis para as pessoas'). 21/12 (Simone): sem trava principal. Toda trava com 2 sins aparece no resultado; se nenhuma tiver 2, aparecem as que tiveram 1 sim.",
       "respostaPublica": [
         "Enviei 💛 Se não achar, olha nas solicitações de mensagem.",
         "Chegou aí? Deixei no seu direct um teste rápido sobre o seu bloqueio.",
@@ -106,17 +106,23 @@
           "seguranca": {
             "nome": "Prosperidade",
             "texto": "O seu bloqueio está na Prosperidade. É ele que muda a sua voz na hora de dizer o preço.",
-            "audio": ""
+            "audio": "",
+            "em": "na Prosperidade",
+            "frase": "O bloqueio na Prosperidade muda a sua voz na hora de dizer o preço."
           },
           "visibilidade": {
             "nome": "Visibilidade",
             "texto": "O seu bloqueio está na Visibilidade. É ele que faz você gravar e apagar, e deixa você e o seu trabalho invisíveis para as pessoas.",
-            "audio": ""
+            "audio": "",
+            "em": "na Visibilidade",
+            "frase": "O bloqueio na Visibilidade faz você gravar e apagar, e deixa você e o seu trabalho invisíveis para as pessoas."
           },
           "autovalor": {
             "nome": "Autovalor",
             "texto": "O seu bloqueio está no Autovalor. É ele que faz você sentir que ainda não sabe o suficiente, mesmo sabendo.",
-            "audio": ""
+            "audio": "",
+            "em": "no Autovalor",
+            "frase": "O bloqueio no Autovalor faz você sentir que ainda não sabe o suficiente, mesmo sabendo."
           },
           "nenhum": {
             "nome": "Nenhum",
@@ -158,7 +164,8 @@
           "texto": "Tudo bem, cada pessoa tem o seu momento 🤍 Pra gente continuar perto, criei um grupo no WhatsApp para terapeutas. Lá você convive com outros terapeutas e eu compartilho novidades, exercícios e reflexões, áudios de reprogramação, visualização ativa e outras técnicas inovadoras, ferramentas criadas com inteligência artificial pra divulgar o seu trabalho e otimizar a sua rotina (como respostas automáticas no WhatsApp) e tutoriais de como conduzir as consultas. Quer entrar?",
           "botao": "Entrar no grupo",
           "url": "https://chat.whatsapp.com/FbGSEseKpavJM6YqtylEHI"
-        }
+        },
+        "textoVarias": "Os seus bloqueios estão {lista}."
       },
       "nota": " 18/12: grupo.url = Lista de Espera RE:SET (Agora não / Não é o meu momento → caixa do grupo)."
     },
