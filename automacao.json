@@ -105,10 +105,10 @@
         "resultados": {
           "seguranca": {
             "nome": "Prosperidade",
-            "texto": "O seu bloqueio está na Prosperidade. É ele que muda a sua voz na hora de dizer o preço.",
+            "texto": "O seu bloqueio está na Prosperidade. É ele que trava na hora de dar o preço, dá desconto antes de pedirem.",
             "audio": "",
             "em": "na Prosperidade",
-            "frase": "O bloqueio da Prosperidade muda a sua voz na hora de dizer o preço."
+            "frase": "O bloqueio da Prosperidade trava na hora de dar o preço, dá desconto antes de pedirem."
           },
           "visibilidade": {
             "nome": "Visibilidade",
