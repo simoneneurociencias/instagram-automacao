@@ -108,7 +108,7 @@
             "texto": "O seu bloqueio está na Prosperidade. É ele que muda a sua voz na hora de dizer o preço.",
             "audio": "",
             "em": "na Prosperidade",
-            "frase": "O bloqueio na Prosperidade muda a sua voz na hora de dizer o preço."
+            "frase": "O bloqueio da Prosperidade muda a sua voz na hora de dizer o preço."
           },
           "visibilidade": {
             "nome": "Visibilidade",
@@ -122,7 +122,7 @@
             "texto": "O seu bloqueio está no Autovalor. É ele que faz você sentir que ainda não sabe o suficiente, mesmo sabendo.",
             "audio": "",
             "em": "no Autovalor",
-            "frase": "O bloqueio no Autovalor faz você sentir que ainda não sabe o suficiente, mesmo sabendo."
+            "frase": "O bloqueio do Autovalor faz você sentir que ainda não sabe o suficiente, mesmo sabendo."
           },
           "nenhum": {
             "nome": "Nenhum",
