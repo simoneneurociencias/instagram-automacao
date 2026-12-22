@@ -75,6 +75,44 @@
       "soPalavra": true
     },
     {
+      "nome": "agilidade-minicurso",
+      "ativo": false,
+      "palavras": [
+        "agilidade",
+        "agilidadi",
+        "ajilidade",
+        "agilidades",
+        "ágil",
+        "agil"
+      ],
+      "origens": [
+        "comentario"
+      ],
+      "porLegenda": true,
+      "soPalavra": true,
+      "_porque": "Simone 22/12/2026: venda AVULSA do Minicurso Consultório Inteligente no WhatsApp (Eduzz #3187635, R$ 67, conta transformesuamente.rio). Quem comenta AGILIDADE recebe a conversa (copy-chief) e o botão do checkout. DESLIGADA de propósito: ela só vende depois que o webinário acabar; ligar quando ela disser 'liga a AGILIDADE'.",
+      "respostaPublica": [
+        "Te mandei no direct! Dá uma olhada lá.",
+        "Acabei de te enviar no direct. Se não aparecer, olha em solicitações de mensagem.",
+        "Já está no seu direct! Confere também as solicitações."
+      ],
+      "permissao": {
+        "titulo": "Que bom que você comentou AGILIDADE!",
+        "subtitulo": "Toca no botão aqui embaixo e eu te mando tudo por aqui.",
+        "botao": "Quero receber"
+      },
+      "textosAntes": [
+        "Sabe aquela mensagem que você digita igual todo dia? Confirmação, lembrete, \"quanto custa a sessão?\"",
+        "No Minicurso Consultório Inteligente eu mostro no celular, clique a clique, como deixar o WhatsApp Business fazendo isso: respostas rápidas com atalho, saudação, mensagem de ausência, listas e mensagens programadas.",
+        "E você ainda leva um PDF com 16 mensagens prontas. Configura uma vez e as mensagens cuidam do que se repete. Sobra mais tempo para cuidar de quem você atende."
+      ],
+      "botaoFinal": {
+        "texto": "São R$ 67, o acesso é liberado logo após a compra e você tem 7 dias de garantia.",
+        "botao": "Quero agilidade",
+        "url": "https://chk.eduzz.com/89AXPP350D"
+      }
+    },
+    {
       "nome": "reset-teste",
       "ativo": true,
       "palavras": [
